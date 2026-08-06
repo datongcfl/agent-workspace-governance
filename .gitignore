@@ -19,7 +19,7 @@ workflows/auto_v1/archive/
 workflows/auto_v1/logs/
 
 # Deployment artifacts
-workflows/auto_v1/auto_v1_deploy*.tar.gz
+workflows/auto_v1_deploy*.tar.gz
 *.zip
 
 # Local runtime scripts
