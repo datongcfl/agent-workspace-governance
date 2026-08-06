@@ -1,0 +1,8 @@
+{
+    "schema": "workspace.home.v1",
+    "workspace_root": "{{WORKSPACE_ROOT}}",
+    "registry": "{{WORKSPACE_ROOT}}/WORKSPACE_REGISTRY.md",
+    "protocol": "{{WORKSPACE_ROOT}}/WORKSPACE_PROTOCOL.md",
+    "agent_rules": "{{WORKSPACE_ROOT}}/AGENTS.md",
+    "updated_at": "{{GENERATED_AT}}"
+}

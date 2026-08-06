@@ -1,0 +1,56 @@
+# Local MCP config
+.mcp.json
+
+# Runtime state & config
+STATE_DIGEST.json
+DEPLOYMENT_STATE.json
+HERMES_LAUNCH_POLICY.json
+CURRENT_STATE.md
+
+# Local tool config
+.codewhale/
+
+# Version history (contains local paths)
+VERSION_RECORDS/
+
+# Runtime task data
+workflows/auto_v1/queue/
+workflows/auto_v1/archive/
+workflows/auto_v1/logs/
+
+# Deployment artifacts
+workflows/auto_v1/auto_v1_deploy*.tar.gz
+*.zip
+
+# Local runtime scripts
+workflows/auto_v1/scripts/start_auto_v1.ps1
+workflows/auto_v1/scripts/stop_auto_v1.ps1
+workflows/auto_v1/scripts/status_auto_v1.ps1
+workflows/auto_v1/scripts/watch_auto_v1_status.ps1
+workflows/auto_v1/scripts/setup_codewhale_mcp.ps1
+workflows/auto_v1/scripts/install_auto_v1_login_task.ps1
+workflows/auto_v1/scripts/diagnose_workbuddy.ps1
+
+# Local handoff
+AUTO_V1_WORKFLOW_HANDOFF_*.md
+
+# Local operations log (contains local paths)
+OPERATIONS_LOG.md
+
+# Local task archive (contains local paths)
+TASK_ARCHIVE.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
